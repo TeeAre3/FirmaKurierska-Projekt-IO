@@ -1,0 +1,30 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "src": "../src",
+          "files": [ "Kurier.Domain/Kurier.Domain.csproj" ]
+        }
+      ],
+      "dest": "api"
+    }
+  ],
+  "build": {
+    "content": [
+      {
+        "files": [ "api/**.yml", "api/index.md" ]
+      },
+      {
+        "files": [ "toc.yml", "index.md" ]
+      }
+    ],
+    "dest": "../docs/dokumentacja",
+    "globalMetadata": {
+      "_appTitle": "Kurier - dokumentacja API",
+      "_appName": "Kurier",
+      "_enableSearch": true
+    },
+    "template": [ "default" ]
+  }
+}

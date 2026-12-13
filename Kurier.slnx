@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Kurier.Demo/Kurier.Demo.csproj" />
+  <Project Path="src/Kurier.Domain/Kurier.Domain.csproj" />
+  <Project Path="tests/Kurier.Domain.Tests/Kurier.Domain.Tests.csproj" />
+</Solution>
