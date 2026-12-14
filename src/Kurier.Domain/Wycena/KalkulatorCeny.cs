@@ -4,8 +4,16 @@ public class KalkulatorCeny
 {
     public decimal ObliczCene(decimal wagaKg, decimal dlugoscCm, decimal szerokoscCm, decimal wysokoscCm)
     {
-        decimal cenaBazowa = WyznaczCeneBazowa(wagaKg);
+        if (wagaKg <= 0m) throw new ArgumentOutOfRangeException(nameof(wagaKg));
+        if (dlugoscCm <= 0m) throw new ArgumentOutOfRangeException(nameof(dlugoscCm));
+        if (szerokoscCm <= 0m) throw new ArgumentOutOfRangeException(nameof(szerokoscCm));
+        if (wysokoscCm <= 0m) throw new ArgumentOutOfRangeException(nameof(wysokoscCm));
+
         decimal najdluzszyBokCm = WyznaczNajdluzszyBok(dlugoscCm, szerokoscCm, wysokoscCm);
+        if (wagaKg > 30m) throw new PaczkaPozaLimitemException(wagaKg, najdluzszyBokCm, "Przekroczona waga.");
+        if (najdluzszyBokCm > 120m) throw new PaczkaPozaLimitemException(wagaKg, najdluzszyBokCm, "Przekroczony bok.");
+
+        decimal cenaBazowa = WyznaczCeneBazowa(wagaKg);
         decimal doplata = najdluzszyBokCm > 60m ? 15.00m : 0m;
         return cenaBazowa + doplata;
     }
