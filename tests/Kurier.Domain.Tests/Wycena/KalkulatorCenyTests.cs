@@ -53,4 +53,34 @@ public class KalkulatorCenyTests
         // Assert
         Assert.Equal(oczekiwanaCena, cena);
     }
+
+    [Fact]
+    public void ObliczCene_NajdluzszyBokRowny60Cm_NieDoliczaDoplatyGabarytowej()
+    {
+        // Arrange
+        decimal waga = 2m;
+
+        // Act
+        decimal cena = _kalkulator.ObliczCene(waga, 60, 20, 20);
+
+        // Assert
+        Assert.Equal(18.00m, cena);
+    }
+
+    [Theory]
+    [InlineData(2, 61, 20, 20, 33.00)]
+    [InlineData(2, 20, 120, 20, 33.00)]
+    [InlineData(10, 20, 20, 80, 40.00)]
+    public void ObliczCene_NajdluzszyBokPowyzej60CmDo120Cm_Dolicza15ZlDoplaty(
+        decimal waga, decimal dlugosc, decimal szerokosc, decimal wysokosc, decimal oczekiwanaCena)
+    {
+        // Arrange
+        // (parametry z InlineData)
+
+        // Act
+        decimal cena = _kalkulator.ObliczCene(waga, dlugosc, szerokosc, wysokosc);
+
+        // Assert
+        Assert.Equal(oczekiwanaCena, cena);
+    }
 }
