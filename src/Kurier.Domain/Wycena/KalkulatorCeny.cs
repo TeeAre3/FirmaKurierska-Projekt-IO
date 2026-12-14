@@ -5,9 +5,13 @@ public class KalkulatorCeny
     public decimal ObliczCene(decimal wagaKg, decimal dlugoscCm, decimal szerokoscCm, decimal wysokoscCm)
     {
         decimal cenaBazowa = WyznaczCeneBazowa(wagaKg);
-        decimal maxBok = Math.Max(dlugoscCm, Math.Max(szerokoscCm, wysokoscCm));
-        return maxBok > 60m ? cenaBazowa + 15.00m : cenaBazowa;
+        decimal najdluzszyBokCm = WyznaczNajdluzszyBok(dlugoscCm, szerokoscCm, wysokoscCm);
+        decimal doplata = najdluzszyBokCm > 60m ? 15.00m : 0m;
+        return cenaBazowa + doplata;
     }
+
+    private static decimal WyznaczNajdluzszyBok(decimal dlugoscCm, decimal szerokoscCm, decimal wysokoscCm)
+        => Math.Max(dlugoscCm, Math.Max(szerokoscCm, wysokoscCm));
 
     private static decimal WyznaczCeneBazowa(decimal wagaKg) => wagaKg switch
     {
