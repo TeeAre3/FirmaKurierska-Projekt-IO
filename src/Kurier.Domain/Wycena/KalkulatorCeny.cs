@@ -4,6 +4,8 @@ public class KalkulatorCeny
 {
     public decimal ObliczCene(decimal wagaKg, decimal dlugoscCm, decimal szerokoscCm, decimal wysokoscCm)
     {
-        return 12.00m;
+        return WyznaczCeneBazowa(wagaKg);
     }
+
+    private static decimal WyznaczCeneBazowa(decimal wagaKg) => 12.00m;
 }
