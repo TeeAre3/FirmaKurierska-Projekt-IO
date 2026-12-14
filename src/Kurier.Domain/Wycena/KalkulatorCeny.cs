@@ -4,7 +4,9 @@ public class KalkulatorCeny
 {
     public decimal ObliczCene(decimal wagaKg, decimal dlugoscCm, decimal szerokoscCm, decimal wysokoscCm)
     {
-        return WyznaczCeneBazowa(wagaKg);
+        decimal cenaBazowa = WyznaczCeneBazowa(wagaKg);
+        decimal maxBok = Math.Max(dlugoscCm, Math.Max(szerokoscCm, wysokoscCm));
+        return maxBok > 60m ? cenaBazowa + 15.00m : cenaBazowa;
     }
 
     private static decimal WyznaczCeneBazowa(decimal wagaKg) => wagaKg switch
