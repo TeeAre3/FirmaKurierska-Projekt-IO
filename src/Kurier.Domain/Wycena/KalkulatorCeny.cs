@@ -7,12 +7,12 @@ public class KalkulatorCeny
         return WyznaczCeneBazowa(wagaKg);
     }
 
-    private static decimal WyznaczCeneBazowa(decimal wagaKg)
+    private static decimal WyznaczCeneBazowa(decimal wagaKg) => wagaKg switch
     {
-        if (wagaKg <= 1m) return 12.00m;
-        if (wagaKg <= 5m) return 18.00m;
-        if (wagaKg <= 10m) return 25.00m;
-        if (wagaKg <= 20m) return 35.00m;
-        return 50.00m;
-    }
+        <= 1m => 12.00m,
+        <= 5m => 18.00m,
+        <= 10m => 25.00m,
+        <= 20m => 35.00m,
+        _ => 50.00m
+    };
 }
