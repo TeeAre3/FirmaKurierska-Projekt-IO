@@ -32,4 +32,25 @@ public class KalkulatorCenyTests
         // Assert
         Assert.Equal(12.00m, cena);
     }
+
+    [Theory]
+    [InlineData(1.01, 18.00)]
+    [InlineData(5.00, 18.00)]
+    [InlineData(5.01, 25.00)]
+    [InlineData(10.00, 25.00)]
+    [InlineData(10.01, 35.00)]
+    [InlineData(20.00, 35.00)]
+    [InlineData(20.01, 50.00)]
+    [InlineData(30.00, 50.00)]
+    public void ObliczCene_ProgiWagoweBezGabarytu_ZwracaPoprawnaCeneBazowa(decimal waga, decimal oczekiwanaCena)
+    {
+        // Arrange
+        decimal bok = 20m;
+
+        // Act
+        decimal cena = _kalkulator.ObliczCene(waga, bok, bok, bok);
+
+        // Assert
+        Assert.Equal(oczekiwanaCena, cena);
+    }
 }
