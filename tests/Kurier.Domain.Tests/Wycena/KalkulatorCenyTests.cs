@@ -7,6 +7,8 @@ public class KalkulatorCenyTests
 {
     private readonly KalkulatorCeny _kalkulator = new();
 
+    // ---------- Ceny bazowe i progi wagowe ----------
+
     [Fact]
     public void ObliczCene_WagaPolKilogramaBezGabarytu_Zwraca12Zl()
     {
@@ -54,6 +56,8 @@ public class KalkulatorCenyTests
         Assert.Equal(oczekiwanaCena, cena);
     }
 
+    // ---------- Dopłata gabarytowa ----------
+
     [Fact]
     public void ObliczCene_NajdluzszyBokRowny60Cm_NieDoliczaDoplatyGabarytowej()
     {
@@ -72,7 +76,11 @@ public class KalkulatorCenyTests
     [InlineData(2, 20, 120, 20, 33.00)]
     [InlineData(10, 20, 20, 80, 40.00)]
     public void ObliczCene_NajdluzszyBokPowyzej60CmDo120Cm_Dolicza15ZlDoplaty(
-        decimal waga, decimal dlugosc, decimal szerokosc, decimal wysokosc, decimal oczekiwanaCena)
+        decimal waga,
+        decimal dlugosc,
+        decimal szerokosc,
+        decimal wysokosc,
+        decimal oczekiwanaCena)
     {
         // Arrange
         // (parametry z InlineData)
@@ -82,5 +90,109 @@ public class KalkulatorCenyTests
 
         // Assert
         Assert.Equal(oczekiwanaCena, cena);
+    }
+
+    [Fact]
+    public void ObliczCene_MaksymalnaWagaIMaksymalnyBok_Zwraca65Zl()
+    {
+        // Arrange
+        decimal waga = 30m;
+
+        // Act
+        decimal cena = _kalkulator.ObliczCene(waga, 120, 50, 40);
+
+        // Assert
+        Assert.Equal(65.00m, cena);
+    }
+
+    // ---------- Limity paczki (PaczkaPozaLimitemException) ----------
+
+    [Theory]
+    [InlineData(30.01)]
+    [InlineData(45.00)]
+    public void ObliczCene_WagaPowyzej30Kg_RzucaPaczkaPozaLimitemException(decimal waga)
+    {
+        // Arrange
+        decimal bok = 20m;
+
+        // Act
+        var wyjatek = Assert.Throws<PaczkaPozaLimitemException>(
+            () => _kalkulator.ObliczCene(waga, bok, bok, bok));
+
+        // Assert
+        Assert.Equal(waga, wyjatek.WagaKg);
+    }
+
+    [Theory]
+    [InlineData(121, 20, 20)]
+    [InlineData(20, 120.01, 20)]
+    [InlineData(20, 20, 150)]
+    public void ObliczCene_NajdluzszyBokPowyzej120Cm_RzucaPaczkaPozaLimitemException(
+        decimal dlugosc,
+        decimal szerokosc,
+        decimal wysokosc)
+    {
+        // Arrange
+        decimal waga = 2m;
+
+        // Act
+        var wyjatek = Assert.Throws<PaczkaPozaLimitemException>(
+            () => _kalkulator.ObliczCene(waga, dlugosc, szerokosc, wysokosc));
+
+        // Assert
+        Assert.True(wyjatek.NajdluzszyBokCm > 120m);
+    }
+
+    // ---------- Walidacja danych wejściowych (ArgumentOutOfRangeException) ----------
+
+    [Theory]
+    [InlineData(0)]
+    [InlineData(-0.01)]
+    [InlineData(-10)]
+    public void ObliczCene_WagaMniejszaLubRownaZero_RzucaArgumentOutOfRangeException(decimal waga)
+    {
+        // Arrange
+        decimal bok = 20m;
+
+        // Act
+        var wyjatek = Record.Exception(() => _kalkulator.ObliczCene(waga, bok, bok, bok));
+
+        // Assert
+        Assert.IsType<ArgumentOutOfRangeException>(wyjatek);
+    }
+
+    [Theory]
+    [InlineData(0, 20, 20)]
+    [InlineData(-5, 20, 20)]
+    [InlineData(20, 0, 20)]
+    [InlineData(20, -1, 20)]
+    [InlineData(20, 20, 0)]
+    [InlineData(20, 20, -10)]
+    public void ObliczCene_KtorykolwiekWymiarMniejszyLubRownyZero_RzucaArgumentOutOfRangeException(
+        decimal dlugosc,
+        decimal szerokosc,
+        decimal wysokosc)
+    {
+        // Arrange
+        decimal waga = 2m;
+
+        // Act
+        var wyjatek = Record.Exception(() => _kalkulator.ObliczCene(waga, dlugosc, szerokosc, wysokosc));
+
+        // Assert
+        Assert.IsType<ArgumentOutOfRangeException>(wyjatek);
+    }
+
+    [Fact]
+    public void ObliczCene_UjemnyWymiarOrazPrzekroczonaWaga_NajpierwWalidujeDodatnioscParametrow()
+    {
+        // Arrange
+        decimal waga = 35m;
+
+        // Act
+        var wyjatek = Record.Exception(() => _kalkulator.ObliczCene(waga, -5, 20, 20));
+
+        // Assert
+        Assert.IsType<ArgumentOutOfRangeException>(wyjatek);
     }
 }
