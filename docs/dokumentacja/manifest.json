@@ -1,0 +1,154 @@
+{
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
+  "source_base_path": "C:/Users/TeeAre3/Desktop/desktop/UBB/sem5/IO/FirmaKurierska/FirmaKurierska-Projekt-IO/docfx",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kurier.Domain.Przesylki.NiedozwolonaOperacjaException",
+      "Summary": "<p sourcefile=\"api/Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.yml\" sourcestartlinenumber=\"1\">Wyjątek zgłaszany, gdy operacja na przesyłce nie jest dozwolona w jej aktualnym statusie\n(np. anulowanie zlecenia po odbiorze paczki od nadawcy).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Kurier.Domain.Przesylki.Przesylka.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Kurier.Domain.Przesylki.Przesylka.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kurier.Domain.Przesylki.Przesylka",
+      "Summary": "<p sourcefile=\"api/Kurier.Domain.Przesylki.Przesylka.yml\" sourcestartlinenumber=\"1\">Przesyłka kurierska i jej cykl życia, zrealizowany wzorcem Stan (rola: Kontekst).\nKlasa przechowuje dane przesyłki oraz bieżący stan i deleguje do niego wszystkie operacje.\nTo stan decyduje, czy operacja jest dozwolona i jaki status następuje po niej.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Kurier.Domain.Przesylki.ZmianaStatusu.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Kurier.Domain.Przesylki.ZmianaStatusu.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kurier.Domain.Przesylki.ZmianaStatusu",
+      "Summary": "<p sourcefile=\"api/Kurier.Domain.Przesylki.ZmianaStatusu.yml\" sourcestartlinenumber=\"1\">Wpis w historii zmian statusu przesyłki.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Kurier.Domain.Przesylki.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Kurier.Domain.Przesylki.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kurier.Domain.Przesylki",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Kurier.Domain.Wycena.KalkulatorCeny.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Kurier.Domain.Wycena.KalkulatorCeny.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kurier.Domain.Wycena.KalkulatorCeny",
+      "Summary": "<p sourcefile=\"api/Kurier.Domain.Wycena.KalkulatorCeny.yml\" sourcestartlinenumber=\"1\">Kalkulator wyliczający cenę przesyłki kurierskiej na podstawie jej wagi oraz wymiarów.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Kurier.Domain.Wycena.PaczkaPozaLimitemException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Kurier.Domain.Wycena.PaczkaPozaLimitemException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kurier.Domain.Wycena.PaczkaPozaLimitemException",
+      "Summary": "<p sourcefile=\"api/Kurier.Domain.Wycena.PaczkaPozaLimitemException.yml\" sourcestartlinenumber=\"1\">Wyjątek zgłaszany, gdy paczka przekracza dopuszczalną wagę lub maksymalny wymiar przesyłki.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Kurier.Domain.Wycena.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Kurier.Domain.Wycena.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Kurier.Domain.Wycena",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

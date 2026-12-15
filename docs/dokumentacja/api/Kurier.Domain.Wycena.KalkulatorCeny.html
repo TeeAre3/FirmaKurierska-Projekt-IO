@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+
+  <head>
+    <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+      <title>Class KalkulatorCeny | Kurier - dokumentacja API </title>
+      <meta name="viewport" content="width=device-width">
+      <meta name="title" content="Class KalkulatorCeny | Kurier - dokumentacja API ">
+    
+    <meta name="description" content="Kalkulator wyliczający cenę przesyłki kurierskiej na podstawie jej wagi oraz wymiar&#243;w.">
+      <link rel="shortcut icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../styles/docfx.vendor.min.css">
+      <link rel="stylesheet" href="../styles/docfx.css">
+      <link rel="stylesheet" href="../styles/main.css">
+      <meta property="docfx:navrel" content="../toc.html">
+      <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+
+              <a class="navbar-brand" href="../index.html">
+                <img id="logo" class="svg" src="../logo.svg" alt="Kurier">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Kurier.Domain.Wycena.KalkulatorCeny">
+
+
+
+  <h1 id="Kurier_Domain_Wycena_KalkulatorCeny" data-uid="Kurier.Domain.Wycena.KalkulatorCeny" class="text-break">Class KalkulatorCeny</h1>
+  <div class="markdown level0 summary"><p>Kalkulator wyliczający cenę przesyłki kurierskiej na podstawie jej wagi oraz wymiarów.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+    <div class="level1"><span class="xref">KalkulatorCeny</span></div>
+  </div>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </div>
+  <h6><strong>Namespace</strong>: <span class="xref">Kurier</span>.<span class="xref">Domain</span>.<a class="xref" href="Kurier.Domain.Wycena.html">Wycena</a></h6>
+  <h6><strong>Assembly</strong>: Kurier.Domain.dll</h6>
+  <h5 id="Kurier_Domain_Wycena_KalkulatorCeny_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class KalkulatorCeny</code></pre>
+  </div>
+  <h3 id="fields">Fields
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Wycena_KalkulatorCeny_DoplataGabarytowa.md&amp;value=---%0Auid%3A%20Kurier.Domain.Wycena.KalkulatorCeny.DoplataGabarytowa%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Wycena/KalkulatorCeny.cs/#L26">View Source</a>
+  </span>
+  <h4 id="Kurier_Domain_Wycena_KalkulatorCeny_DoplataGabarytowa" data-uid="Kurier.Domain.Wycena.KalkulatorCeny.DoplataGabarytowa">DoplataGabarytowa</h4>
+  <div class="markdown level1 summary"><p>Kwota dopłaty gabarytowej doliczana, gdy najdłuższy bok przekracza <a class="xref" href="Kurier.Domain.Wycena.KalkulatorCeny.html#Kurier_Domain_Wycena_KalkulatorCeny_ProgGabarytowyCm">ProgGabarytowyCm</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const decimal DoplataGabarytowa = 15.00</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Wycena_KalkulatorCeny_MaksymalnaWagaKg.md&amp;value=---%0Auid%3A%20Kurier.Domain.Wycena.KalkulatorCeny.MaksymalnaWagaKg%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Wycena/KalkulatorCeny.cs/#L11">View Source</a>
+  </span>
+  <h4 id="Kurier_Domain_Wycena_KalkulatorCeny_MaksymalnaWagaKg" data-uid="Kurier.Domain.Wycena.KalkulatorCeny.MaksymalnaWagaKg">MaksymalnaWagaKg</h4>
+  <div class="markdown level1 summary"><p>Maksymalna dopuszczalna waga przesyłki w kilogramach.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const decimal MaksymalnaWagaKg = 30</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Wycena_KalkulatorCeny_MaksymalnyBokCm.md&amp;value=---%0Auid%3A%20Kurier.Domain.Wycena.KalkulatorCeny.MaksymalnyBokCm%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Wycena/KalkulatorCeny.cs/#L21">View Source</a>
+  </span>
+  <h4 id="Kurier_Domain_Wycena_KalkulatorCeny_MaksymalnyBokCm" data-uid="Kurier.Domain.Wycena.KalkulatorCeny.MaksymalnyBokCm">MaksymalnyBokCm</h4>
+  <div class="markdown level1 summary"><p>Maksymalna dopuszczalna długość najdłuższego boku przesyłki w centymetrach.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const decimal MaksymalnyBokCm = 120</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Wycena_KalkulatorCeny_ProgGabarytowyCm.md&amp;value=---%0Auid%3A%20Kurier.Domain.Wycena.KalkulatorCeny.ProgGabarytowyCm%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Wycena/KalkulatorCeny.cs/#L16">View Source</a>
+  </span>
+  <h4 id="Kurier_Domain_Wycena_KalkulatorCeny_ProgGabarytowyCm" data-uid="Kurier.Domain.Wycena.KalkulatorCeny.ProgGabarytowyCm">ProgGabarytowyCm</h4>
+  <div class="markdown level1 summary"><p>Próg długości najdłuższego boku w centymetrach, powyżej którego naliczana jest dopłata gabarytowa.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const decimal ProgGabarytowyCm = 60</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Wycena_KalkulatorCeny_ObliczCene_System_Decimal_System_Decimal_System_Decimal_System_Decimal_.md&amp;value=---%0Auid%3A%20Kurier.Domain.Wycena.KalkulatorCeny.ObliczCene(System.Decimal%2CSystem.Decimal%2CSystem.Decimal%2CSystem.Decimal)%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Wycena/KalkulatorCeny.cs/#L42">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Wycena_KalkulatorCeny_ObliczCene_" data-uid="Kurier.Domain.Wycena.KalkulatorCeny.ObliczCene*"></a>
+  <h4 id="Kurier_Domain_Wycena_KalkulatorCeny_ObliczCene_System_Decimal_System_Decimal_System_Decimal_System_Decimal_" data-uid="Kurier.Domain.Wycena.KalkulatorCeny.ObliczCene(System.Decimal,System.Decimal,System.Decimal,System.Decimal)">ObliczCene(decimal, decimal, decimal, decimal)</h4>
+  <div class="markdown level1 summary"><p>Oblicza całkowitą cenę przesyłki w złotych na podstawie wagi oraz trzech wymiarów paczki.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public decimal ObliczCene(decimal wagaKg, decimal dlugoscCm, decimal szerokoscCm, decimal wysokoscCm)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></td>
+        <td><span class="parametername">wagaKg</span></td>
+        <td><p>Waga paczki w kilogramach (musi być większa od 0 i nie większa niż 30 kg).</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></td>
+        <td><span class="parametername">dlugoscCm</span></td>
+        <td><p>Długość paczki w centymetrach (musi być większa od 0).</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></td>
+        <td><span class="parametername">szerokoscCm</span></td>
+        <td><p>Szerokość paczki w centymetrach (musi być większa od 0).</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></td>
+        <td><span class="parametername">wysokoscCm</span></td>
+        <td><p>Wysokość paczki w centymetrach (musi być większa od 0).</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></td>
+        <td><p>Całkowita cena przesyłki w złotych.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></td>
+        <td><p>Zgłaszany, gdy <code class="paramref">wagaKg</code> lub którykolwiek z wymiarów jest mniejszy bądź równy zero.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Wycena.PaczkaPozaLimitemException.html">PaczkaPozaLimitemException</a></td>
+        <td><p>Zgłaszany, gdy <code class="paramref">wagaKg</code> przekracza 30 kg lub najdłuższy bok przekracza 120 cm.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+</article>
+          </div>
+
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                  <li>
+                    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Wycena_KalkulatorCeny.md&amp;value=---%0Auid%3A%20Kurier.Domain.Wycena.KalkulatorCeny%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A" class="contribution-link">Edit this page</a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Wycena/KalkulatorCeny.cs/#L6" class="contribution-link">View Source</a>
+                  </li>
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In this article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top">Back to top</a>
+            </span>
+      
+      <span>Generated by <strong>DocFX</strong></span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="text/javascript" src="../styles/docfx.vendor.min.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>
