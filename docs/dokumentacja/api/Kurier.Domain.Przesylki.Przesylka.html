@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+
+  <head>
+    <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+      <title>Class Przesylka | Kurier - dokumentacja API </title>
+      <meta name="viewport" content="width=device-width">
+      <meta name="title" content="Class Przesylka | Kurier - dokumentacja API ">
+    
+    <meta name="description" content="Przesyłka kurierska i jej cykl życia, zrealizowany wzorcem Stan (rola: Kontekst). Klasa przechowuje dane przesyłki oraz bieżący stan i deleguje do niego wszystkie operacje. To stan decyduje, czy operacja jest dozwolona i jaki status następuje po niej.">
+      <link rel="shortcut icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../styles/docfx.vendor.min.css">
+      <link rel="stylesheet" href="../styles/docfx.css">
+      <link rel="stylesheet" href="../styles/main.css">
+      <meta property="docfx:navrel" content="../toc.html">
+      <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+
+              <a class="navbar-brand" href="../index.html">
+                <img id="logo" class="svg" src="../logo.svg" alt="Kurier">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Kurier.Domain.Przesylki.Przesylka">
+
+
+
+  <h1 id="Kurier_Domain_Przesylki_Przesylka" data-uid="Kurier.Domain.Przesylki.Przesylka" class="text-break">Class Przesylka</h1>
+  <div class="markdown level0 summary"><p>Przesyłka kurierska i jej cykl życia, zrealizowany wzorcem Stan (rola: Kontekst).
+Klasa przechowuje dane przesyłki oraz bieżący stan i deleguje do niego wszystkie operacje.
+To stan decyduje, czy operacja jest dozwolona i jaki status następuje po niej.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+    <div class="level1"><span class="xref">Przesylka</span></div>
+  </div>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </div>
+  <h6><strong>Namespace</strong>: <span class="xref">Kurier</span>.<span class="xref">Domain</span>.<a class="xref" href="Kurier.Domain.Przesylki.html">Przesylki</a></h6>
+  <h6><strong>Assembly</strong>: Kurier.Domain.dll</h6>
+  <h5 id="Kurier_Domain_Przesylki_Przesylka_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class Przesylka</code></pre>
+  </div>
+  <h3 id="constructors">Constructors
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka__ctor_System_String_.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.%23ctor(System.String)%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L19">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka__ctor_" data-uid="Kurier.Domain.Przesylki.Przesylka.#ctor*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka__ctor_System_String_" data-uid="Kurier.Domain.Przesylki.Przesylka.#ctor(System.String)">Przesylka(string)</h4>
+  <div class="markdown level1 summary"><p>Tworzy nową przesyłkę w statusie &quot;Oczekuje na płatność&quot;.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Przesylka(string idZlecenia)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
+        <td><span class="parametername">idZlecenia</span></td>
+        <td><p>Identyfikator zlecenia, z którego powstała przesyłka.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></td>
+        <td><p>Identyfikator jest pusty lub składa się wyłącznie z białych znaków.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="fields">Fields
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_MaksymalnaLiczbaProb.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.MaksymalnaLiczbaProb%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L11">View Source</a>
+  </span>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_MaksymalnaLiczbaProb" data-uid="Kurier.Domain.Przesylki.Przesylka.MaksymalnaLiczbaProb">MaksymalnaLiczbaProb</h4>
+  <div class="markdown level1 summary"><p>Liczba nieudanych prób doręczenia, po której paczka musi zostać zwrócona do nadawcy.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int MaksymalnaLiczbaProb = 2</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="properties">Properties
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_CzyZakonczona.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.CzyZakonczona%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L43">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_CzyZakonczona_" data-uid="Kurier.Domain.Przesylki.Przesylka.CzyZakonczona*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_CzyZakonczona" data-uid="Kurier.Domain.Przesylki.Przesylka.CzyZakonczona">CzyZakonczona</h4>
+  <div class="markdown level1 summary"><p>Informuje, czy przesyłka jest w stanie końcowym i nie dopuszcza już żadnej operacji.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CzyZakonczona { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_Historia.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.Historia%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L46">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_Historia_" data-uid="Kurier.Domain.Przesylki.Przesylka.Historia*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_Historia" data-uid="Kurier.Domain.Przesylki.Przesylka.Historia">Historia</h4>
+  <div class="markdown level1 summary"><p>Historia zmian statusu w kolejności ich wystąpienia.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;ZmianaStatusu&gt; Historia { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="Kurier.Domain.Przesylki.ZmianaStatusu.html">ZmianaStatusu</a>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_IdZlecenia.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.IdZlecenia%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L28">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_IdZlecenia_" data-uid="Kurier.Domain.Przesylki.Przesylka.IdZlecenia*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_IdZlecenia" data-uid="Kurier.Domain.Przesylki.Przesylka.IdZlecenia">IdZlecenia</h4>
+  <div class="markdown level1 summary"><p>Identyfikator zlecenia, z którego powstała przesyłka.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string IdZlecenia { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_KurierOdbioru.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.KurierOdbioru%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L34">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_KurierOdbioru_" data-uid="Kurier.Domain.Przesylki.Przesylka.KurierOdbioru*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_KurierOdbioru" data-uid="Kurier.Domain.Przesylki.Przesylka.KurierOdbioru">KurierOdbioru</h4>
+  <div class="markdown level1 summary"><p>Kurier przydzielony do odbioru paczki od nadawcy. Przed przydziałem ma wartość null.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? KurierOdbioru { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_LiczbaNieudanychProb.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.LiczbaNieudanychProb%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L37">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_LiczbaNieudanychProb_" data-uid="Kurier.Domain.Przesylki.Przesylka.LiczbaNieudanychProb*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_LiczbaNieudanychProb" data-uid="Kurier.Domain.Przesylki.Przesylka.LiczbaNieudanychProb">LiczbaNieudanychProb</h4>
+  <div class="markdown level1 summary"><p>Liczba dotychczas zarejestrowanych nieudanych prób doręczenia.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int LiczbaNieudanychProb { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_NumerPrzesylki.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.NumerPrzesylki%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L31">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_NumerPrzesylki_" data-uid="Kurier.Domain.Przesylki.Przesylka.NumerPrzesylki*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_NumerPrzesylki" data-uid="Kurier.Domain.Przesylki.Przesylka.NumerPrzesylki">NumerPrzesylki</h4>
+  <div class="markdown level1 summary"><p>Numer przesyłki nadany po potwierdzeniu płatności. Przed płatnością ma wartość null.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? NumerPrzesylki { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_Status.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.Status%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L40">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_Status_" data-uid="Kurier.Domain.Przesylki.Przesylka.Status*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_Status" data-uid="Kurier.Domain.Przesylki.Przesylka.Status">Status</h4>
+  <div class="markdown level1 summary"><p>Czytelna nazwa aktualnego statusu przesyłki.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Status { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_Anuluj.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.Anuluj%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L60">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_Anuluj_" data-uid="Kurier.Domain.Przesylki.Przesylka.Anuluj*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_Anuluj" data-uid="Kurier.Domain.Przesylki.Przesylka.Anuluj">Anuluj()</h4>
+  <div class="markdown level1 summary"><p>Anuluje zlecenie przed odbiorem paczki od nadawcy.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Anuluj()</code></pre>
+  </div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Paczka została już odebrana lub przesyłka jest w stanie końcowym.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_OdrzucPlatnosc.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.OdrzucPlatnosc%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L56">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_OdrzucPlatnosc_" data-uid="Kurier.Domain.Przesylki.Przesylka.OdrzucPlatnosc*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_OdrzucPlatnosc" data-uid="Kurier.Domain.Przesylki.Przesylka.OdrzucPlatnosc">OdrzucPlatnosc()</h4>
+  <div class="markdown level1 summary"><p>Rejestruje nieudaną płatność: zlecenie zostaje anulowane.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OdrzucPlatnosc()</code></pre>
+  </div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Operacja jest niedozwolona w bieżącym statusie.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_PotwierdzDoreczenie.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.PotwierdzDoreczenie%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L86">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_PotwierdzDoreczenie_" data-uid="Kurier.Domain.Przesylki.Przesylka.PotwierdzDoreczenie*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_PotwierdzDoreczenie" data-uid="Kurier.Domain.Przesylki.Przesylka.PotwierdzDoreczenie">PotwierdzDoreczenie()</h4>
+  <div class="markdown level1 summary"><p>Potwierdza doręczenie paczki odbiorcy. Przesyłka przechodzi do stanu końcowego &quot;Doręczona&quot;.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PotwierdzDoreczenie()</code></pre>
+  </div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Przesyłka nie jest w doręczeniu.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_PotwierdzPlatnosc_System_String_.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.PotwierdzPlatnosc(System.String)%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L52">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_PotwierdzPlatnosc_" data-uid="Kurier.Domain.Przesylki.Przesylka.PotwierdzPlatnosc*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_PotwierdzPlatnosc_System_String_" data-uid="Kurier.Domain.Przesylki.Przesylka.PotwierdzPlatnosc(System.String)">PotwierdzPlatnosc(string)</h4>
+  <div class="markdown level1 summary"><p>Potwierdza udaną płatność: nadaje numer przesyłki i przenosi ją do statusu &quot;Opłacona&quot;.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PotwierdzPlatnosc(string numerPrzesylki)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
+        <td><span class="parametername">numerPrzesylki</span></td>
+        <td><p>Numer nadawany przesyłce (nie może być pusty).</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></td>
+        <td><p>Numer przesyłki jest pusty.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Operacja jest niedozwolona w bieżącym statusie.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_PrzydzielKurieraDoOdbioru_System_String_.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.PrzydzielKurieraDoOdbioru(System.String)%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L66">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_PrzydzielKurieraDoOdbioru_" data-uid="Kurier.Domain.Przesylki.Przesylka.PrzydzielKurieraDoOdbioru*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_PrzydzielKurieraDoOdbioru_System_String_" data-uid="Kurier.Domain.Przesylki.Przesylka.PrzydzielKurieraDoOdbioru(System.String)">PrzydzielKurieraDoOdbioru(string)</h4>
+  <div class="markdown level1 summary"><p>Przydziela kuriera do odbioru paczki od nadawcy.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PrzydzielKurieraDoOdbioru(string kurier)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
+        <td><span class="parametername">kurier</span></td>
+        <td><p>Nazwa lub identyfikator kuriera (nie może być pusty).</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></td>
+        <td><p>Kurier nie został podany.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Operacja jest niedozwolona w bieżącym statusie.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_PrzyjmijWMagazynie.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.PrzyjmijWMagazynie%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L74">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_PrzyjmijWMagazynie_" data-uid="Kurier.Domain.Przesylki.Przesylka.PrzyjmijWMagazynie*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_PrzyjmijWMagazynie" data-uid="Kurier.Domain.Przesylki.Przesylka.PrzyjmijWMagazynie">PrzyjmijWMagazynie()</h4>
+  <div class="markdown level1 summary"><p>Rejestruje przyjęcie i posortowanie paczki w magazynie.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PrzyjmijWMagazynie()</code></pre>
+  </div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Operacja jest niedozwolona w bieżącym statusie.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_PrzyjmijZwrot.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.PrzyjmijZwrot%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L98">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_PrzyjmijZwrot_" data-uid="Kurier.Domain.Przesylki.Przesylka.PrzyjmijZwrot*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_PrzyjmijZwrot" data-uid="Kurier.Domain.Przesylki.Przesylka.PrzyjmijZwrot">PrzyjmijZwrot()</h4>
+  <div class="markdown level1 summary"><p>Rejestruje przyjęcie zwrotu w magazynie i odesłanie paczki do nadawcy. Stan końcowy.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PrzyjmijZwrot()</code></pre>
+  </div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Zwrot nie został wcześniej zlecony.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_PrzypiszDoTrasy.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.PrzypiszDoTrasy%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L82">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_PrzypiszDoTrasy_" data-uid="Kurier.Domain.Przesylki.Przesylka.PrzypiszDoTrasy*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_PrzypiszDoTrasy" data-uid="Kurier.Domain.Przesylki.Przesylka.PrzypiszDoTrasy">PrzypiszDoTrasy()</h4>
+  <div class="markdown level1 summary"><p>Przypisuje paczkę do trasy doręczenia. Po nieudanej próbie jest to ponowny przydział,
+dozwolony tylko wtedy, gdy nie wykorzystano jeszcze limitu prób
+(<a class="xref" href="Kurier.Domain.Przesylki.Przesylka.html#Kurier_Domain_Przesylki_Przesylka_MaksymalnaLiczbaProb">MaksymalnaLiczbaProb</a>).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PrzypiszDoTrasy()</code></pre>
+  </div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Operacja jest niedozwolona w bieżącym statusie lub wykorzystano limit prób.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_RejestrujNieudanaProbe.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.RejestrujNieudanaProbe%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L90">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_RejestrujNieudanaProbe_" data-uid="Kurier.Domain.Przesylki.Przesylka.RejestrujNieudanaProbe*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_RejestrujNieudanaProbe" data-uid="Kurier.Domain.Przesylki.Przesylka.RejestrujNieudanaProbe">RejestrujNieudanaProbe()</h4>
+  <div class="markdown level1 summary"><p>Rejestruje nieudaną próbę doręczenia (np. odbiorca nieobecny) i zwiększa licznik prób.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RejestrujNieudanaProbe()</code></pre>
+  </div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Przesyłka nie jest w doręczeniu.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_RejestrujOdbiorOdNadawcy.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.RejestrujOdbiorOdNadawcy%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L70">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_RejestrujOdbiorOdNadawcy_" data-uid="Kurier.Domain.Przesylki.Przesylka.RejestrujOdbiorOdNadawcy*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_RejestrujOdbiorOdNadawcy" data-uid="Kurier.Domain.Przesylki.Przesylka.RejestrujOdbiorOdNadawcy">RejestrujOdbiorOdNadawcy()</h4>
+  <div class="markdown level1 summary"><p>Rejestruje odebranie paczki od nadawcy przez kuriera.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RejestrujOdbiorOdNadawcy()</code></pre>
+  </div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Operacja jest niedozwolona w bieżącym statusie.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka_ZlecZwrot.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka.ZlecZwrot%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L94">View Source</a>
+  </span>
+  <a id="Kurier_Domain_Przesylki_Przesylka_ZlecZwrot_" data-uid="Kurier.Domain.Przesylki.Przesylka.ZlecZwrot*"></a>
+  <h4 id="Kurier_Domain_Przesylki_Przesylka_ZlecZwrot" data-uid="Kurier.Domain.Przesylki.Przesylka.ZlecZwrot">ZlecZwrot()</h4>
+  <div class="markdown level1 summary"><p>Zleca zwrot paczki do nadawcy. Możliwy dopiero po wykorzystaniu limitu nieudanych prób.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ZlecZwrot()</code></pre>
+  </div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Kurier.Domain.Przesylki.NiedozwolonaOperacjaException.html">NiedozwolonaOperacjaException</a></td>
+        <td><p>Przesyłka nie jest po nieudanej próbie lub limit prób nie został wykorzystany.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+</article>
+          </div>
+
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                  <li>
+                    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/new/23-wygenerowanie-dokumentacji-z-wszystkich-klas/apiSpec/new?filename=Kurier_Domain_Przesylki_Przesylka.md&amp;value=---%0Auid%3A%20Kurier.Domain.Przesylki.Przesylka%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A" class="contribution-link">Edit this page</a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/TeeAre3/FirmaKurierska-Projekt-IO/blob/23-wygenerowanie-dokumentacji-z-wszystkich-klas/src/Kurier.Domain/Przesylki/Przesylka.cs/#L8" class="contribution-link">View Source</a>
+                  </li>
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In this article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top">Back to top</a>
+            </span>
+      
+      <span>Generated by <strong>DocFX</strong></span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="text/javascript" src="../styles/docfx.vendor.min.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>
